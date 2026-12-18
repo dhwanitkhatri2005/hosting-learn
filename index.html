@@ -1,0 +1,291 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grand Palace Hotel | Luxury Stay</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;color:#222;background:#fff}
+header{background:#102b25;color:white;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:100}
+.logo{font-size:25px;font-weight:bold;color:#d6b56d}
+nav a{color:white;text-decoration:none;margin-left:22px;font-size:14px}
+nav a:hover{color:#d6b56d}
+.hero{height:570px;background:linear-gradient(#0006,#0008),url('https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1600') center/cover;display:flex;align-items:center;justify-content:center;text-align:center;color:white;padding:20px}
+.hero h1{font-size:55px;margin-bottom:15px}
+.hero p{font-size:18px;margin-bottom:25px}
+.btn{display:inline-block;background:#c5a45e;color:white;padding:13px 27px;text-decoration:none;border:none;border-radius:3px;cursor:pointer;font-size:15px}
+.btn:hover{background:#a98843}
+section{padding:75px 7%}
+.section-title{text-align:center;margin-bottom:40px}
+.section-title h2{font-size:34px;color:#183b30;margin-bottom:12px}
+.section-title p{color:#777}
+.booking{background:#f4f1e9;padding:30px 7%;margin-top:-1px}
+.booking form{display:grid;grid-template-columns:repeat(4,1fr) auto;gap:15px;align-items:end}
+label{display:block;margin-bottom:8px;font-size:14px;font-weight:bold}
+input,select,textarea{width:100%;padding:12px;border:1px solid #ddd;border-radius:3px;font-size:14px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.about img{width:100%;height:380px;object-fit:cover;border-radius:5px}
+.about h2{font-size:34px;color:#183b30;margin-bottom:20px}
+.about p{line-height:1.8;color:#666;margin-bottom:18px}
+.rooms{background:#fafafa}
+.room-grid,.service-grid,.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+.card{background:white;box-shadow:0 4px 20px #0000000c;border-radius:5px;overflow:hidden}
+.card img{width:100%;height:220px;object-fit:cover}
+.card-content{padding:22px}
+.card h3{color:#183b30;margin-bottom:12px}
+.card p{color:#777;line-height:1.6;margin-bottom:15px}
+.price{color:#b28d46;font-weight:bold;font-size:20px}
+.services{background:#fff}
+.service{padding:30px 20px;text-align:center;background:#f8f7f3;border-radius:5px}
+.service .icon{font-size:38px;margin-bottom:15px}
+.service h3{margin-bottom:10px;color:#183b30}
+.service p{color:#777;line-height:1.6}
+.gallery-grid img{width:100%;height:230px;object-fit:cover;border-radius:4px}
+.testimonials{background:#f5f2eb}
+.review{padding:30px;background:white;text-align:center;border-radius:5px}
+.review p{color:#666;line-height:1.7;margin-bottom:15px}
+.review h4{color:#183b30}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.contact-info p{margin:20px 0;color:#666;line-height:1.7}
+.contact form{display:grid;gap:15px}
+footer{background:#102b25;color:white;text-align:center;padding:30px}
+footer p{color:#ccc;margin-top:10px;font-size:14px}
+@media(max-width:850px){
+nav{display:none}
+.booking form{grid-template-columns:1fr 1fr}
+.about,.contact{grid-template-columns:1fr}
+.room-grid,.service-grid,.gallery-grid{grid-template-columns:1fr 1fr}
+.hero h1{font-size:38px}
+}
+@media(max-width:550px){
+.room-grid,.service-grid,.gallery-grid{grid-template-columns:1fr}
+.booking form{grid-template-columns:1fr}
+.hero{height:450px}
+.hero h1{font-size:32px}
+section{padding:55px 6%}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">GRAND PALACE</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#rooms">Rooms</a>
+<a href="#services">Facilities</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<div>
+<h1>Experience Luxury & Comfort</h1>
+<p>Welcome to Grand Palace Hotel – Your Perfect Stay Destination</p>
+<a href="#booking" class="btn">Book Your Stay</a>
+</div>
+</div>
+
+<div class="booking" id="booking">
+<div class="section-title">
+<h2>Book Your Room</h2>
+<p>Reserve your perfect stay with us</p>
+</div>
+<form id="bookingForm">
+<div>
+<label>Check In</label>
+<input type="date" id="checkin" required>
+</div>
+<div>
+<label>Check Out</label>
+<input type="date" id="checkout" required>
+</div>
+<div>
+<label>Guests</label>
+<select id="guests">
+<option>1 Guest</option>
+<option>2 Guests</option>
+<option>3 Guests</option>
+<option>4 Guests</option>
+<option>5+ Guests</option>
+</select>
+</div>
+<div>
+<label>Room Type</label>
+<select id="room">
+<option>Deluxe Room</option>
+<option>Executive Suite</option>
+<option>Presidential Suite</option>
+</select>
+</div>
+<button class="btn" type="submit">Book Now</button>
+</form>
+</div>
+
+<section id="about">
+<div class="about">
+<img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=900" alt="Hotel interior">
+<div>
+<h2>Welcome to Grand Palace Hotel</h2>
+<p>Discover a world of elegance, comfort, and exceptional hospitality. Grand Palace Hotel offers a memorable experience for business and leisure travelers.</p>
+<p>Enjoy beautifully designed rooms, premium facilities, delicious cuisine, and personalized services. Our goal is to make every stay unforgettable.</p>
+<a href="#rooms" class="btn">Explore Rooms</a>
+</div>
+</div>
+</section>
+
+<section class="rooms" id="rooms">
+<div class="section-title">
+<h2>Our Luxury Rooms</h2>
+<p>Choose the perfect room for your stay</p>
+</div>
+<div class="room-grid">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=800" alt="Deluxe room">
+<div class="card-content">
+<h3>Deluxe Room</h3>
+<p>Elegant interiors, comfortable bedding, modern amenities and a relaxing atmosphere.</p>
+<div class="price">₹3,500 / Night</div><br>
+<a href="#booking" class="btn">Book Room</a>
+</div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800" alt="Executive suite">
+<div class="card-content">
+<h3>Executive Suite</h3>
+<p>Spacious accommodation with premium furnishings and exclusive guest services.</p>
+<div class="price">₹5,500 / Night</div><br>
+<a href="#booking" class="btn">Book Room</a>
+</div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=800" alt="Presidential suite">
+<div class="card-content">
+<h3>Presidential Suite</h3>
+<p>Experience ultimate luxury with spacious living areas and premium comfort.</p>
+<div class="price">₹9,000 / Night</div><br>
+<a href="#booking" class="btn">Book Room</a>
+</div>
+</div>
+</div>
+</section>
+
+<section class="services" id="services">
+<div class="section-title">
+<h2>Hotel Facilities</h2>
+<p>Everything you need for a comfortable stay</p>
+</div>
+<div class="service-grid">
+<div class="service"><div class="icon">🏊</div><h3>Swimming Pool</h3><p>Relax and refresh in our beautiful swimming pool.</p></div>
+<div class="service"><div class="icon">🍽️</div><h3>Restaurant</h3><p>Enjoy delicious meals prepared by expert chefs.</p></div>
+<div class="service"><div class="icon">💆</div><h3>Spa & Wellness</h3><p>Experience relaxation and rejuvenation.</p></div>
+<div class="service"><div class="icon">📶</div><h3>Free Wi-Fi</h3><p>Stay connected with high-speed internet.</p></div>
+<div class="service"><div class="icon">🚗</div><h3>Parking</h3><p>Safe and secure parking for our guests.</p></div>
+<div class="service"><div class="icon">🛎️</div><h3>24/7 Room Service</h3><p>Our staff is always available to assist you.</p></div>
+</div>
+</section>
+
+<section id="gallery">
+<div class="section-title">
+<h2>Our Gallery</h2>
+<p>Explore the beauty of Grand Palace Hotel</p>
+</div>
+<div class="gallery-grid">
+<img src="https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=700" alt="Hotel">
+<img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=700" alt="Swimming pool">
+<img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=700" alt="Restaurant">
+<img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?w=700" alt="Hotel room">
+<img src="https://images.unsplash.com/photo-1540518614846-7eded433c457?w=700" alt="Bedroom">
+<img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=700" alt="Dining">
+</div>
+</section>
+
+<section class="testimonials">
+<div class="section-title">
+<h2>Guest Reviews</h2>
+<p>What our customers say about us</p>
+</div>
+<div class="room-grid">
+<div class="review"><p>"Amazing hotel with beautiful rooms and excellent hospitality. Highly recommended!"</p><h4>Rahul Sharma</h4>⭐⭐⭐⭐⭐</div>
+<div class="review"><p>"Very comfortable stay. The food was delicious and the staff was very helpful."</p><h4>Priya Patel</h4>⭐⭐⭐⭐⭐</div>
+<div class="review"><p>"Excellent service, peaceful environment and wonderful facilities. Will visit again."</p><h4>Amit Verma</h4>⭐⭐⭐⭐⭐</div>
+</div>
+</section>
+
+<section id="contact">
+<div class="section-title">
+<h2>Contact Us</h2>
+<p>We would love to hear from you</p>
+</div>
+<div class="contact">
+<div class="contact-info">
+<h3>Grand Palace Hotel</h3>
+<p>📍 Address: Ahmedabad, Gujarat, India</p>
+<p>📞 Phone: +91 98765 43210</p>
+<p>✉️ Email: info@grandpalacehotel.com</p>
+<p>🕒 Reception: Open 24 Hours</p>
+</div>
+<form id="contactForm">
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Your Email" required>
+<input type="tel" placeholder="Phone Number">
+<textarea rows="5" placeholder="Your Message" required></textarea>
+<button type="submit" class="btn">Send Message</button>
+</form>
+</div>
+</section>
+
+<footer>
+<h2>GRAND PALACE HOTEL</h2>
+<p>Luxury | Comfort | Hospitality</p>
+<p>© <span id="year"></span> Grand Palace Hotel. All Rights Reserved.</p>
+</footer>
+
+<script>
+document.getElementById("year").textContent=new Date().getFullYear();
+
+const today=new Date().toISOString().split("T")[0];
+document.getElementById("checkin").min=today;
+document.getElementById("checkout").min=today;
+
+document.getElementById("checkin").addEventListener("change",function(){
+document.getElementById("checkout").min=this.value;
+});
+
+document.getElementById("bookingForm").addEventListener("submit",function(e){
+e.preventDefault();
+
+const checkin=document.getElementById("checkin").value;
+const checkout=document.getElementById("checkout").value;
+
+if(checkout<=checkin){
+alert("Check-out date must be after check-in date.");
+return;
+}
+
+const guests=document.getElementById("guests").value;
+const room=document.getElementById("room").value;
+
+alert(
+"Booking enquiry submitted successfully!\n\n"+
+"Check In: "+checkin+
+"\nCheck Out: "+checkout+
+"\nGuests: "+guests+
+"\nRoom: "+room+
+"\n\nThis is a demo. No actual reservation has been created."
+);
+});
+
+document.getElementById("contactForm").addEventListener("submit",function(e){
+e.preventDefault();
+alert("Thank you! Your demo message has been submitted.");
+this.reset();
+});
+</script>
+
+</body>
+</html>
